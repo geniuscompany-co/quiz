@@ -584,7 +584,7 @@ def list_quizzes(owner="_shared"):
         "quiz_chapter9.json": "Chapter 9: Ethical Entrepreneurship & Social Impact",
         "quiz_chapter13.json": "Chapter 13: Sharing Your Business Story & Next Steps",
         "quiz_chapter13_scenarios.json": "Chapter 13 (Scenarios): Sharing Your Business Story & Next Steps",
-        "quiz_entr101_master150.json": "ENTR 101: Comprehensive Master Review (All 10 Chapters)",
+        "quiz_entr101_study_guide.json": "ENTR 101: Study Guide",
         "quiz_fun_facts.json": "Fun Facts Trivia",
         "quiz_keeper_lost_cities.json": "Keeper of the Lost Cities (Shannon Messenger)",
         "quiz_star_wars.json": "Star Wars: Ultimate Galaxy Trivia",
@@ -603,7 +603,7 @@ def list_quizzes(owner="_shared"):
         "quiz_chapter9.json": "ENTR 101 Quizzes",
         "quiz_chapter13.json": "ENTR 101 Quizzes",
         "quiz_chapter13_scenarios.json": "ENTR 101 Quizzes",
-        "quiz_entr101_master150.json": "ENTR 101 Quizzes",
+        "quiz_entr101_study_guide.json": "ENTR 101 Quizzes",
     }
     hidden = K.builtin_deleted()
     files = sorted(f for f in os.listdir(ROOT)
@@ -3553,7 +3553,7 @@ class H(BaseHTTPRequestHandler):
             elif file_in:
                 target_file = file_in
             else:
-                target_file = "quiz_entr101_master150.json"
+                target_file = "quiz_entr101_study_guide.json"
             meta = next((x for x in list_quizzes(owner) if x.get("file") == target_file), None)
             if not meta and target_file.startswith("uq:"):
                 parts = target_file.split(":", 2)
@@ -3561,7 +3561,7 @@ class H(BaseHTTPRequestHandler):
                     meta = next((x for x in list_quizzes(parts[1]) if x.get("file") == target_file), None)
             raw_qs = load_quiz(target_file)
             qs_ = [dict((k, v) for k, v in x.items() if k != "note") for x in raw_qs]
-            title_ = re.sub(r"\s*\(\d+\s*(?:Qs|slides?)\)\s*$", "", (meta or {}).get("title") or "ENTR 101: Comprehensive Master Review (All 10 Chapters)", flags=re.I)
+            title_ = re.sub(r"\s*\(\d+\s*(?:Qs|slides?)\)\s*$", "", (meta or {}).get("title") or "ENTR 101: Study Guide", flags=re.I)
             self.send({
                 "file": target_file,
                 "title": title_,

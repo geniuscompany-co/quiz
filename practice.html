@@ -1324,7 +1324,7 @@ function onPracTopicFilterChange(){
 
 async function fetchAssignedQuiz(forceRetry){
   if(lockedQuiz && !lockedQuiz.error && !forceRetry) return lockedQuiz;
-  const targetFile = PRAC_FILE || 'quiz_entr101_master150.json';
+  const targetFile = PRAC_FILE || 'quiz_entr101_study_guide.json';
   const qUrl = PRAC_KEY
     ? '/api/quiz_data?k=' + encodeURIComponent(PRAC_KEY)
     : '/api/quiz_data?file=' + encodeURIComponent(targetFile);
@@ -1336,7 +1336,7 @@ async function fetchAssignedQuiz(forceRetry){
     lockedQuiz = {
       id: 'assigned',
       file: data.file || targetFile,
-      title: String(data.title || 'ENTR 101: Comprehensive Master Review (All 10 Chapters)').replace(/\s*\(\d+\s*(?:Qs|slides?)\)\s*$/i, ''),
+      title: String(data.title || 'ENTR 101: Study Guide').replace(/\s*\(\d+\s*(?:Qs|slides?)\)\s*$/i, ''),
       questions: gradable,
       count: gradable.length
     };

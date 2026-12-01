@@ -1,0 +1,702 @@
+[
+  {
+    "q": "Why do Problem-First Entrepreneurs often last longer than businesses started only to make a profit?",
+    "a": [
+      "They solve real problems that people in their community face every day.",
+      "They keep their costs low, so they can still make money when sales go down.",
+      "They study market trends and choose products that stay popular for years.",
+      "They build strong customer ties and grow the business slowly to lower risk."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 1: Problem-First Entrepreneurship",
+    "src": "Chapter 1, page 5",
+    "quote": "Research from MIT shows that these problem-driven businesses often outlast businesses started purely for profit. Why? Because they solve real problems people face every day."
+  },
+  {
+    "q": "Which one is true of Problem-First Entrepreneurship, not Opportunity-First Entrepreneurship?",
+    "a": [
+      "It looks for new market chances and makes new solutions for future customer needs.",
+      "It starts from urgent needs and grows through customer payments.",
+      "It starts by studying what customers want and making a detailed plan to make money for a long time.",
+      "It looks for markets with few sellers and brings in products that can grow a lot."
+    ],
+    "c": 1,
+    "t": 20,
+    "topic": "Chapter 1: Problem-First Entrepreneurship",
+    "src": "Chapter 1, page 6",
+    "quote": "Problem-First Entrepreneurship: Starts from urgent needs or problems; Uses resources you already have; Begins making money quickly; Grows through customer payments; Deeply connected to local community."
+  },
+  {
+    "q": "How does starting a business with limited resources help you waste less?",
+    "a": [
+      "You focus only on what truly matters instead of spending on extras.",
+      "You use low-cost ways to make things and do not buy costly tools until the business makes money.",
+      "You lower money risks by starting small and growing slowly as more customers come.",
+      "You keep track of your stock and buy supplies based on the sales you expect."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 1: Problem-First Entrepreneurship",
+    "src": "Chapter 1, page 7",
+    "quote": "You waste less - With limited resources, you focus only on what truly matters"
+  },
+  {
+    "q": "How can a new entrepreneur start a business when they have almost no money at all?",
+    "a": [
+      "By working with local businesses that share things with you for a part of your future earnings.",
+      "By starting with a small, low-cost service and putting the first money back into growing the business.",
+      "By agreeing with suppliers to pay later, so they can sell products first.",
+      "By exchanging services or using materials and tools they already have."
+    ],
+    "c": 3,
+    "t": 20,
+    "topic": "Chapter 1: Problem-First Entrepreneurship",
+    "src": "Chapter 1, page 8",
+    "quote": "Myth 1: 'You need a lot of money to start a business.' Reality: Many successful businesses start with less than $50. Some start with no money at all—just exchanging services or using materials you already have."
+  },
+  {
+    "q": "Why should you plan your new business to make cash from day one?",
+    "a": [
+      "Even a small amount of early money shows your business idea works.",
+      "Early money gives you cash to buy supplies and tools and to grow.",
+      "Making money fast means you need less money from others, and you keep control of your business.",
+      "Steady early sales help you stay strong with money and get ready for surprise costs."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 1: Problem-First Entrepreneurship",
+    "src": "Chapter 1, page 9",
+    "quote": "Make Money from Day One: Design your business to generate cash immediately. Even small amounts of early revenue prove your idea works."
+  },
+  {
+    "q": "Why do local entrepreneurs have a \"secret advantage\" over large outside companies when starting a community business?",
+    "a": [
+      "They can win loyal customers faster by using ties and friends they already have in the community.",
+      "They already understand what neighbors truly need and what fits the local culture.",
+      "They can act faster when local needs change because they work close to customers and have fewer big-company rules.",
+      "They can build strong ties with local suppliers and community leaders, who can give them help and business chances."
+    ],
+    "c": 1,
+    "t": 20,
+    "topic": "Chapter 2: Finding Real Problems to Solve",
+    "src": "Chapter 2, pages 12–13",
+    "quote": "As an entrepreneur in your community, you have special knowledge that outsiders would pay a lot of money to access. You already understand: What people in your community truly need (not what outsiders think they need); What people are willing to pay for (even with limited money); Which solutions will fit your culture and which will fail; Who the trusted people and places in your community are."
+  },
+  {
+    "q": "What is a \"Poorly Solved Problem\" when you look for business opportunities in your area?",
+    "a": [
+      "A need where existing options are too expensive, break quickly, or waste people's time.",
+      "Customers have many products to choose from, but they keep looking for one that fits them better.",
+      "A need that businesses already meet well, but that could get more customers with better ads.",
+      "A problem that affects many people, but no product or service solves it yet."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 2: Finding Real Problems to Solve",
+    "src": "Chapter 2, page 14",
+    "quote": "2. Poorly Solved Problems: These are needs with existing solutions that fall short: Expensive transportation options that people can’t reliably afford; Low-quality products that break quickly; Services that waste people’s time with inefficiency"
+  },
+  {
+    "q": "How does \"The Five Whys\" tool help you find a real business opportunity?",
+    "a": [
+      "It looks at customer complaints in at least five ways to find patterns that show needs no one meets.",
+      "It asks \"why\" five times to go past surface symptoms to the root problem.",
+      "It looks at five possible causes of unhappy customers to find which problems give the best business chance.",
+      "It looks at five solutions to a problem that keeps happening, to find the most useful and low-cost business idea."
+    ],
+    "c": 1,
+    "t": 20,
+    "topic": "Chapter 2: Finding Real Problems to Solve",
+    "src": "Chapter 2, page 14",
+    "quote": "Tool #1: The Five Whys: To find the real problem worth solving, ask 'why' five times."
+  },
+  {
+    "q": "What does the \"Painkiller vs. Vitamin\" test teach about choosing a business idea?",
+    "a": [
+      "Urgent solutions that people truly need sell much better than nice-to-have improvements.",
+      "Products that fix one clear problem are more likely to get customers than products with many unrelated benefits.",
+      "Businesses that fix problems that happen often can make steadier money than businesses that fix rare problems.",
+      "Solutions that give clear benefits right away are more likely to get paying customers than ones that promise benefits later."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 2: Finding Real Problems to Solve",
+    "src": "Chapter 2, page 16",
+    "quote": "The 'Painkiller vs. Vitamin' Test: Painkillers (solutions to urgent problems) sell better than vitamins (nice-to-have improvements). Ask: 'Is this solution something people NEED or just something they might WANT?'"
+  },
+  {
+    "q": "What is the best proof that a business idea passes the \"Willingness to Pay\" test?",
+    "a": [
+      "Fifty neighbors sign a letter asking a new shop to open on their street.",
+      "A local microfinance officer agrees to look at your one-page business model plan.",
+      "People are already spending their own money on imperfect solutions to the problem.",
+      "Local shop owners offer to put your flyers in their front windows for free."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 2: Finding Real Problems to Solve",
+    "src": "Chapter 2, page 16",
+    "quote": "The 'Willingness to Pay' Test: Ask: 'Have people already shown they’ll spend money to solve this problem?' Look for evidence that people are already paying for imperfect solutions. This proves they value a solution enough to pay for it."
+  },
+  {
+    "q": "Why are service-based businesses ideal when you are starting out with almost no money?",
+    "a": [
+      "Service businesses can keep start-up costs low by working from home and not paying rent for a shop.",
+      "Service businesses can get cash right away by offering low-cost help to customers with everyday tasks.",
+      "You can start earning from your first customer using just your time and skills without needing inventory.",
+      "Service businesses can lower money risk by starting with few customers and growing only as demand grows."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 3: Business Models for Bootstrapped Ventures",
+    "src": "Chapter 3, page 23",
+    "quote": "1. Service-Based Businesses: Services are perfect for bootstrapped businesses because they require almost no upfront investment—just your time and skills... Why Services Work When Starting Out: You start earning from your first customer; You can adjust your offering based on feedback; You don’t need inventory or materials (or very little); You build relationships that lead to repeat business"
+  },
+  {
+    "q": "Why does an Aggregation and Distribution business model work well when starting with limited money?",
+    "a": [
+      "You add value by giving easy access to products, without making them yourself.",
+      "You spend less at the start by buying products from suppliers, not by buying machines to make them.",
+      "You make more money by putting together products from many suppliers for buyers who want more choice.",
+      "You lower your money risk by buying small amounts and adding more products as buyers ask for them."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 3: Business Models for Bootstrapped Ventures",
+    "src": "Chapter 3, page 25",
+    "quote": "3. Aggregation and Distribution: This model involves collecting products from various sources and making them available to customers who can’t easily access them directly... Why Aggregation Works When Starting Out: You don’t need to create products yourself; You add value through convenience or access"
+  },
+  {
+    "q": "In the simple Business Model Canvas for bootstrapped ventures, what does \"Value Proposition\" mean?",
+    "a": [
+      "The special features that make your product different from all others in the market.",
+      "The benefit you offer buyers, and why they would choose you over other choices.",
+      "Your full business plan: your goals, your money plans, and steps to succeed over time.",
+      "The good and bad points of your business, compared with other businesses: price, quality, and service."
+    ],
+    "c": 1,
+    "t": 20,
+    "topic": "Chapter 3: Business Models for Bootstrapped Ventures",
+    "src": "Chapter 3, page 27",
+    "quote": "2. Value Proposition: What specific benefit do you offer these customers? Why would they choose you over alternatives or doing nothing?"
+  },
+  {
+    "q": "How should you count your own time and the equipment you already own when you work out the full cost?",
+    "a": [
+      "Count your work cost from the pay you hope to earn, and count tools you own as part of your first investment.",
+      "Give your own work an hourly pay value, but count equipment costs only when you must fix or replace it.",
+      "Count the cost of using your equipment, and give your own time a fair hourly value.",
+      "Work out your work and equipment costs from what other businesses charge, then change your prices to stay competitive."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 3: Business Models for Bootstrapped Ventures",
+    "src": "Chapter 3, page 28",
+    "quote": "1. Calculate Your Full Costs: Add up everything it costs to provide your product or service: Materials or ingredients; Transportation; Equipment use (even if you already own it); Your time (assign a reasonable hourly value); Any other direct costs"
+  },
+  {
+    "q": "If your prices are too low to cover your real costs, what is the best way to raise them?",
+    "a": [
+      "Try the higher price with new buyers first, then slowly raise prices for current buyers and explain the value they get.",
+      "Tell current buyers about the price rise in advance, so they can get ready, and keep one price for all buyers.",
+      "Offer different prices for different quality, service, or extra benefits, so buyers can pick what fits their money.",
+      "Slowly raise prices on your most popular products, and give discounts or rewards to keep buyers who come back often."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 3: Business Models for Bootstrapped Ventures",
+    "src": "Chapter 3, page 29",
+    "quote": "She tested her new pricing with new customers first. To her surprise, they accepted it readily. She then gradually increased prices for existing customers, explaining the value they received."
+  },
+  {
+    "q": "What are the three steps that repeat in the Lean Startup cycle?",
+    "a": [
+      "Observe, Design, and Sell.",
+      "Build, Measure, and Learn.",
+      "Listen, Sketch, and Launch.",
+      "Test, Price, and Scale."
+    ],
+    "c": 1,
+    "t": 20,
+    "topic": "Chapter 4: Lean Startup in a No-Capital Environment",
+    "src": "Chapter 4, pages 34–35",
+    "quote": "The Build-Measure-Learn Cycle: The heart of the Lean Startup approach is a simple three-step cycle: 1. BUILD... 2. MEASURE... 3. LEARN"
+  },
+  {
+    "q": "Why is the fear \"competitors will steal my simple idea\" wrong, when you launch a basic MVP?",
+    "a": [
+      "Starting with an MVP lets you get early buyers and make your name known before other sellers bring out the same kind of product.",
+      "Testing with real buyers helps you keep improving your product, so it is hard for other sellers to copy your success.",
+      "Starting early gives you useful buyer feedback and real practice that other sellers would need time to learn.",
+      "Ideas are worth nothing without action, and your local knowledge and customer relationships are worth more than the idea."
+    ],
+    "c": 3,
+    "t": 20,
+    "topic": "Chapter 4: Lean Startup in a No-Capital Environment",
+    "src": "Chapter 4, page 36",
+    "quote": "'Competitors will steal my simple idea.' Reality: Ideas are worthless without execution. Your local knowledge and customer relationships are more valuable than the idea itself."
+  },
+  {
+    "q": "Why does starting with an imperfect MVP not hurt your reputation with early customers?",
+    "a": [
+      "Being honest that your product is still being made, and asking buyers for feedback, builds trust with early buyers.",
+      "Giving early buyers a special price and special extras makes them want to support the product while you improve it.",
+      "Showing the product to a few buyers you choose with care lets you find and fix problems before you sell to more people.",
+      "Answering buyer complaints fast and giving money back or a new product shows you care about quality and happy buyers."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 4: Lean Startup in a No-Capital Environment",
+    "src": "Chapter 4, page 36",
+    "quote": "'I’ll damage my reputation with an imperfect product.' Reality: Being honest about your product being in development and actively seeking feedback actually builds trust with early customers."
+  },
+  {
+    "q": "What is the goal of \"The One-Customer Test\" when you are testing a new business idea?",
+    "a": [
+      "To find one possible buyer with a clear need and use what they say to improve your product first.",
+      "To see if one first buyer likes your solution enough to tell other people about it.",
+      "To find just one customer who will pay you to solve their problem, and do the work by hand to learn from it.",
+      "To see if one sale can bring in enough money to pay for the cost of making the product."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 4: Lean Startup in a No-Capital Environment",
+    "src": "Chapter 4, page 37",
+    "quote": "3. The One-Customer Test: Instead of planning a whole business, find just ONE customer who will pay you to solve their problem. Deliver your solution manually, even if it’s not efficient or scalable yet. This single transaction teaches you more than weeks of planning."
+  },
+  {
+    "q": "How does \"The Single-Feature Focus\" help you test a complex business idea with almost no money?",
+    "a": [
+      "You start by doing just one simple service very well, such as hemming pants before opening a full tailoring shop.",
+      "You make a simple version of your product with cheap materials to see if buyers will pay for it.",
+      "You find the most useful benefit of your idea and use your limited money to reach buyers who need it most.",
+      "You start a small version of your business and slowly add more products or services as more buyers come."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 4: Lean Startup in a No-Capital Environment",
+    "src": "Chapter 4, page 38",
+    "quote": "5. The Single-Feature Focus: Instead of offering a complete product or service, start with just one feature or benefit. For example: A full tailoring business might start with just hemming pants... Perfect one element before adding more complexity."
+  },
+  {
+    "q": "How can you use the \"Solve a Visible Problem for Free\" strategy to market your business without spending money on ads?",
+    "a": [
+      "Give a free ten-minute phone call to help anyone who calls your business number.",
+      "Mail a free short book about fixing things at home to fifty homes in your area.",
+      "Show your skills by fixing something broken in a public place or cleaning up a run-down area related to your business.",
+      "Find a common problem in the community and show a plan to fix it at your shop."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 5: Marketing Without Money",
+    "src": "Chapter 5, pages 48–49",
+    "quote": "2. Solve a Visible Problem for Free: Demonstrate your skills by solving a visible community problem at no charge: Fix something broken in a public space; Offer your services during a community event; Clean up a neglected area related to your business"
+  },
+  {
+    "q": "In the Trust Equation, how do you build \"Intimacy\" with your customers?",
+    "a": [
+      "By showing samples of your work and sharing good words from happy customers.",
+      "By listening more than you talk, remembering personal details, and customizing solutions for individual needs.",
+      "By always keeping your promises and arriving on time for every job.",
+      "By offering a lower price to customers who return to your shop each week."
+    ],
+    "c": 1,
+    "t": 20,
+    "topic": "Chapter 5: Marketing Without Money",
+    "src": "Chapter 5, page 50",
+    "quote": "Intimacy: 'Do you understand my specific needs?' Build personal connection by: Listening more than you talk; Remembering personal details; Customizing solutions for individual needs"
+  },
+  {
+    "q": "In the Trust Equation, how does a business owner show low \"Self-Interest\" and prove they care about the customer?",
+    "a": [
+      "By recommending the right solution for the customer even when it is not the most profitable sale.",
+      "By spending extra time with each customer, even when your shop is busy.",
+      "By giving customers a written promise to fix any problem for free.",
+      "By letting customers pay later if they cannot pay on the day."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 5: Marketing Without Money",
+    "src": "Chapter 5, page 51",
+    "quote": "Self-Interest: 'Are you focused on me or just on making money?' Demonstrate customer focus by: Recommending the right solution, even when it’s not the most profitable for you; Following up after purchase to ensure satisfaction; Showing genuine interest in solving their problem"
+  },
+  {
+    "q": "Why is claiming that your product or service is \"for everyone\" considered a major marketing mistake?",
+    "a": [
+      "Your ads cost more because you must reach a much larger group of people.",
+      "You must spend more time learning about many different kinds of customers.",
+      "Your message becomes too general to connect strongly with any specific group.",
+      "Customers think your product is cheap because it tries to please everyone."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 5: Marketing Without Money",
+    "src": "Chapter 5, page 54",
+    "quote": "Mistake 1: Trying to Serve Everyone: When you claim your business is 'for everyone,' your message becomes too general to resonate with anyone. Be specific about exactly who you help."
+  },
+  {
+    "q": "Why is focusing your marketing on product features instead of customer benefits a mistake?",
+    "a": [
+      "Customers only remember the price and forget what the product can do.",
+      "Customers find long lists of features boring and stop reading your signs.",
+      "Customers think a product with many features must be hard to use.",
+      "Customers care less about what your product is and more about how it improves their lives."
+    ],
+    "c": 3,
+    "t": 20,
+    "topic": "Chapter 5: Marketing Without Money",
+    "src": "Chapter 5, page 54",
+    "quote": "Mistake 2: Focusing on Features Instead of Benefits: Customers care less about what your product/service is and more about how it improves their lives. Always emphasize benefits over features."
+  },
+  {
+    "q": "Why should you pay yourself a fixed amount on a regular schedule instead of taking cash from the business whenever you need it?",
+    "a": [
+      "It lets you take more money home in weeks when your sales are high.",
+      "It makes it much easier to calculate your direct material cost per unit when you review your prices each week.",
+      "Random withdrawals make it impossible to plan and save, while a fixed amount creates stability for you and the business.",
+      "It helps you pay less tax on the money you take home each month."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 6: Financial Management for Micro-Entrepreneurs",
+    "src": "Chapter 6, page 57",
+    "quote": "4. Pay Yourself a Fixed Amount: Decide on a reasonable amount to take from the business regularly, rather than taking money randomly. Why it matters: Random withdrawals make it impossible to plan and save. A fixed 'salary' creates stability for both you and your business."
+  },
+  {
+    "q": "Why can a business with strong daily sales still fail if the owner confuses revenue with profit?",
+    "a": [
+      "Because high expenses can eat up all the sales revenue, leaving no actual profit to support you or grow the business.",
+      "Because high sales use up your stock too fast, so you have nothing left to sell.",
+      "Because high sales mean you must hire more workers and pay them first.",
+      "Because focusing on gross sales revenue causes the owner to set retail prices too high for neighborhood buyers."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 6: Financial Management for Micro-Entrepreneurs",
+    "src": "Chapter 6, pages 57 and 59–60",
+    "quote": "Why it matters: Revenue (sales) is not the same as profit. Many businesses with strong sales still fail because their expenses eat up all the revenue... Profit is what actually supports you and allows the business to grow. Without profit, a business eventually fails."
+  },
+  {
+    "q": "To keep your cash flow healthy, when is the best time to make a major purchase or restock materials?",
+    "a": [
+      "Right after your highest income periods, when your cash on hand is strongest.",
+      "Two weeks before your busy season starts, even if your cash box is nearly empty.",
+      "On the first Monday of every month, regardless of how much you sold that week.",
+      "At the end of the tax year, so you can deduct the full expense immediately."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 6: Financial Management for Micro-Entrepreneurs",
+    "src": "Chapter 6, page 63",
+    "quote": "2. Time Your Purchases Strategically: Make major purchases or investments right after your highest income periods, not before them."
+  },
+  {
+    "q": "When reinvesting profits back into your business, what should you invest in first to get the quickest return?",
+    "a": [
+      "Hiring an outside bookkeeper to audit your weekly sales and expense records.",
+      "Purchasing business insurance to protect your shop against property damage.",
+      "Buying tools or equipment that save you time or improve your quality.",
+      "Building a formal website so customers in distant cities can find your shop."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 6: Financial Management for Micro-Entrepreneurs",
+    "src": "Chapter 6, page 65",
+    "quote": "Reinvestment Priorities: Where to Put Your Business Money First: When reinvesting in your business, focus on these priorities in order: 1. Tools and Equipment That Save Time or Improve Quality: Investments that make your work faster or better usually provide the quickest return."
+  },
+  {
+    "q": "In what situation is taking a small microfinance loan helpful rather than dangerous?",
+    "a": [
+      "When you need extra cash to cover regular weekly operating expenses during a slow sales month.",
+      "When you want startup capital to launch and test an unproven new business idea for the first time.",
+      "When you can use the new loan to pay off several older business debts that are due this month.",
+      "When you are buying essential equipment that will quickly generate enough extra income to repay the loan."
+    ],
+    "c": 3,
+    "t": 20,
+    "topic": "Chapter 6: Financial Management for Micro-Entrepreneurs",
+    "src": "Chapter 6, pages 67–68",
+    "quote": "Microfinance can be helpful for: Purchasing essential equipment that will quickly generate more income; Taking advantage of bulk purchase discounts on inventory; Bridging predictable cash flow gaps (when repayment source is certain); Expanding a proven business model with demonstrated profitability. Avoid borrowing for: Covering regular operating expenses; Unproven business ideas; Personal consumption; Paying off other debts."
+  },
+  {
+    "q": "How should you build and manage your \"Growth Fund\" in Step 2 of the Profit-First Growth Model?",
+    "a": [
+      "Put all of your weekly profits into the growth fund during busy months and pause contributions during slow months.",
+      "Combine your emergency cash reserve and your growth fund in one container so the total balance grows twice as fast.",
+      "Set aside a specific percentage of profits in a separate container or account and do not touch it for regular expenses or emergencies.",
+      "Spend your growth fund at the end of every week on extra raw materials so cash never sits idle in an envelope."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 7: Scaling Without Investment",
+    "src": "Chapter 7, page 75",
+    "quote": "2. Build Your Growth Fund: Set aside a specific percentage of profits regularly for future growth: Create a separate container or account specifically for growth capital; Contribute consistently, even if amounts are small; Don’t touch this money for regular expenses or emergencies; Set clear goals for how much you need before expanding"
+  },
+  {
+    "q": "In Step 4 of Profit-First Growth (\"Implement Changes That Prove Successful\"), when should you proceed to your next growth idea?",
+    "a": [
+      "Only after your current growth change has been scaled up gradually and has fully stabilized.",
+      "As soon as your current growth change recovers the initial money you spent from your growth fund.",
+      "After you have run the new change for two weeks and sold at least ten units to first-time buyers.",
+      "As soon as your current change starts to make a small profit, even before it is fully stable."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 7: Scaling Without Investment",
+    "src": "Chapter 7, page 76",
+    "quote": "4. Implement Changes That Prove Successful: Once a small test shows promise, implement it more fully using your growth fund: Scale up gradually, not all at once; Continue measuring results carefully; Be prepared to adjust or reverse if results change; Only proceed to the next growth idea after the current one stabilizes"
+  },
+  {
+    "q": "Before expanding to new products, new locations, or more customers, what should be your very first growth investment?",
+    "a": [
+      "Extending your daily store hours to see if evening shoppers buy more items.",
+      "Setting aside six months of rent in a fixed bank account for a second shop.",
+      "Offering a temporary price discount to see how much extra volume you can handle.",
+      "Creating simple systems that save your time and keep your quality consistent."
+    ],
+    "c": 3,
+    "t": 20,
+    "topic": "Chapter 7: Scaling Without Investment",
+    "src": "Chapter 7, page 77",
+    "quote": "Time-Saving Systems: The First Growth Investment: Before expanding to new products, locations, or customers, focus first on creating systems that save your time and standardize quality. These systems build the foundation for all future growth."
+  },
+  {
+    "q": "How does the \"Market Penetration\" growth strategy work for an established micro-business?",
+    "a": [
+      "You reach more customers in your existing market area using your current products, established reputation, and low transport costs.",
+      "You introduce a lower-priced version of your product to win over bargain shoppers from competing stalls in distant cities.",
+      "You hire wholesale brokers to export your best-selling products to retail shops in neighboring provinces.",
+      "You stop serving individual walk-in buyers so you can focus exclusively on one large corporate contract."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 7: Scaling Without Investment",
+    "src": "Chapter 7, pages 79–80",
+    "quote": "2. Market Penetration: Reach more customers in your existing market area. Benefits: Uses your knowledge of the local market; Requires no new products or services; Builds on your established reputation; Minimizes transportation and logistics costs"
+  },
+  {
+    "q": "How does a Micro-Franchising growth strategy work for a small business owner?",
+    "a": [
+      "You open small satellite stalls in nearby markets and pay local managers a daily wage to run them.",
+      "You train other people to copy your proven business model in exchange for a fee or share of revenue.",
+      "You license your brand name to larger regional stores that manufacture and sell your product at scale.",
+      "You form an equal partnership with similar shop owners to share one brand name and split all profits."
+    ],
+    "c": 1,
+    "t": 20,
+    "topic": "Chapter 7: Scaling Without Investment",
+    "src": "Chapter 7, page 81",
+    "quote": "4. Micro-Franchising: Train others to replicate your successful business model for a fee or revenue share. Benefits: Expands your business model without direct management; Creates income from your knowledge and systems"
+  },
+  {
+    "q": "What is an effective resilience strategy for overcoming Challenge 1 (\"Inconsistent Cash Flow\" across seasons)?",
+    "a": [
+      "Develop complementary products or services that sell well when your main offerings slow down.",
+      "Build a large stock of raw materials before the slow season starts.",
+      "Cut your prices in half during slow months to bring in more buyers.",
+      "Sell only your best product and stop all other products in slow months."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 8: Overcoming Challenges & Regulations",
+    "src": "Chapter 8, page 91",
+    "quote": "Challenge 1: Inconsistent Cash Flow... Resilience strategies: Build a cash reserve during strong periods to cover at least one month of expenses; Develop complementary products or services that sell when your main offerings slow down; Create advance purchase or subscription options to smooth income"
+  },
+  {
+    "q": "When new competitors appear nearby and try to undercut your prices (Challenge 2), what is the recommended resilience strategy?",
+    "a": [
+      "Lower your prices to match competitors and sell more items each day.",
+      "Focus on quality, service, personalization, and unique elements beyond what competitors can easily copy.",
+      "Copy the new competitors' products and sell them at the same low price.",
+      "Move your shop to a new area where there are no other sellers yet."
+    ],
+    "c": 1,
+    "t": 20,
+    "topic": "Chapter 8: Overcoming Challenges & Regulations",
+    "src": "Chapter 8, page 91",
+    "quote": "Challenge 2: Competition and Price Pressure... Resilience strategies: Focus on quality and service beyond what competitors can easily copy; Build deeper customer relationships through personalization; Add unique elements to your products or services"
+  },
+  {
+    "q": "On the Formalization Spectrum, how should a small business handle formal registration and rules?",
+    "a": [
+      "Move up one level each month on a fixed schedule, whatever your size.",
+      "Wait until your business is large, then jump straight to full formalization.",
+      "Match your level of formalization to your current size and move up gradually as the business grows.",
+      "Wait one full year of steady sales, then do all licensing at once."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 8: Overcoming Challenges & Regulations",
+    "src": "Chapter 8, page 97",
+    "quote": "Research by the International Labour Organization shows that businesses benefit most when they match their level of formalization to their current size and capacity, moving gradually up the spectrum as they grow."
+  },
+  {
+    "q": "What regulatory approach builds stronger businesses and leads to fewer enforcement problems?",
+    "a": [
+      "Finish all government compliance paperwork before you buy any workplace equipment.",
+      "Hire a certified specialist to check your written records before each annual inspection.",
+      "Focusing first on the actual substance of regulations—like real safety, fair treatment, and quality—rather than just paperwork compliance.",
+      "Keep your staff below the minimum size so labor and safety rules do not apply to you."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 8: Overcoming Challenges & Regulations",
+    "src": "Chapter 8, pages 100–101",
+    "quote": "Focus first on actual safety practices, not just compliance paperwork... Research from the World Economic Forum indicates that entrepreneurs who focus first on the substance of regulations (safety, fair treatment, quality) rather than just paperwork compliance build stronger businesses and face fewer enforcement problems."
+  },
+  {
+    "q": "When working with regulatory officials, what is the recommended approach for practicing \"Progressive Compliance\"?",
+    "a": [
+      "Do the easiest and cheapest paperwork first and leave safety rules for later.",
+      "Documenting the good-faith steps you are taking to improve and sharing your written plan with authorities.",
+      "Pay your yearly registration fees in small monthly parts as your income grows.",
+      "Ask the town council for a two-year break from new health and safety rules."
+    ],
+    "c": 1,
+    "t": 20,
+    "topic": "Chapter 8: Overcoming Challenges & Regulations",
+    "src": "Chapter 8, page 102",
+    "quote": "3. Focus on Progressive Compliance: Show good faith efforts toward improvement rather than claiming immediate perfect compliance. Approach: Document the steps you’re taking to improve compliance and share your plan when interacting with authorities."
+  },
+  {
+    "q": "Why do local communities and authorities give \"Preferential Community Support\" to ethical businesses when space or resources become limited?",
+    "a": [
+      "Because ethical businesses usually hire more full-time workers than other shops in the market.",
+      "Because ethical businesses have paid more local permit fees over the years.",
+      "Because communities rally around businesses they see as genuine contributors rather than extractors.",
+      "Because ethical businesses promise to keep their prices the same during community emergencies."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 9: Ethical Entrepreneurship & Social Impact",
+    "src": "Chapter 9, page 108",
+    "quote": "2. Preferential Community Support: Communities rally around businesses they see as contributors, not extractors."
+  },
+  {
+    "q": "Among the Five Foundations of Ethical Business, which practices belong specifically to Foundation 1 (\"Fairness in Every Transaction\")?",
+    "a": [
+      "Charging value-based sustainable prices, paying suppliers and workers promptly and fairly, honoring commitments, and applying policies consistently.",
+      "Tell customers the truth about what you sell, admit mistakes when they occur, and share the facts they need to make good decisions.",
+      "Make your products safe for users, reduce harm to the environment, and improve how your business affects the community.",
+      "Buy materials from local sellers when possible, train young people, share skills, and support community projects and needs."
+    ],
+    "c": 0,
+    "t": 20,
+    "topic": "Chapter 9: Ethical Entrepreneurship & Social Impact",
+    "src": "Chapter 9, pages 108–109",
+    "quote": "1. Fairness in Every Transaction: Ensure that all parties benefit from their interactions with your business. Key practices: Charge prices that provide value to customers while sustaining your business; Pay suppliers and workers promptly and fairly; Honor commitments even when circumstances change; Apply policies consistently for all customers"
+  },
+  {
+    "q": "Under Dilemma 2 (\"Competitor Misconduct\"), what is the recommended ethical response when competitors gain a short-term advantage through dishonest practices?",
+    "a": [
+      "Name the dishonest competitors in public meetings and tell customers not to visit their stalls.",
+      "Educate customers about why your ethical practices matter, emphasize long-term benefits, and build alliances with other ethical businesses.",
+      "Cut your prices below your cost for one month so buyers come back to your shop.",
+      "Report the competitors to market inspectors every day until officials close their shops."
+    ],
+    "c": 1,
+    "t": 20,
+    "topic": "Chapter 9: Ethical Entrepreneurship & Social Impact",
+    "src": "Chapter 9, page 113",
+    "quote": "Dilemma 2: Competitor Misconduct: When competitors use unethical practices that give them an advantage. Ethical approach: Focus on educating customers about why your practices matter; Emphasize the long-term benefits of your ethical approach; Build alliances with other ethical businesses for mutual support; Never compromise your standards to match unethical competitors"
+  },
+  {
+    "q": "Under the \"Urgency vs. Thoroughness\" dilemma, what should you do when a customer demands an immediate repair that would hurt your quality?",
+    "a": [
+      "Take the rushed job and offer a partial refund if the repair fails later.",
+      "Charge an extra rush fee and hire a short-term helper to meet the deadline.",
+      "Promise the fast deadline to win the sale, then call later to explain the delay.",
+      "Explain honestly how much time proper work takes and be willing to lose the sale rather than do poor work."
+    ],
+    "c": 3,
+    "t": 20,
+    "topic": "Chapter 9: Ethical Entrepreneurship & Social Impact",
+    "src": "Chapter 9, page 114",
+    "quote": "Dilemma 3: Urgency vs. Thoroughness... Ethical approach: Communicate honestly about realistic timeframes; When delays are inevitable, inform customers immediately; Maintain minimum quality standards even under pressure; Be willing to lose some business rather than doing poor work."
+  },
+  {
+    "q": "Why should you integrate social impact into your core business operations instead of treating it as a separate charity activity?",
+    "a": [
+      "It gives your business lower city tax rates for registered social enterprises.",
+      "Small businesses that integrate social impact into core operations are more likely to achieve long-term profitability.",
+      "It lets you apply for international foundation grants that you do not repay.",
+      "Customers will pay twenty-five percent more for products marked as charitable."
+    ],
+    "c": 1,
+    "t": 20,
+    "topic": "Chapter 9: Ethical Entrepreneurship & Social Impact",
+    "src": "Chapter 9, page 117",
+    "quote": "A Stanford Social Innovation Review study found that small businesses integrating social impact into their core operations were 35% more likely to achieve long-term profitability than those treating social responsibility as separate from their business activities."
+  },
+  {
+    "q": "In the Six-Part Framework, what belongs in Part 1 (\"The Problem or Need You Address\")?",
+    "a": [
+      "Your solution, who benefits from it, and what makes your business special.",
+      "A real community problem, why it matters daily, how people cope now, and why current options fail.",
+      "Your prices, how you manage costs and quality, and your plans for the future.",
+      "How you started, what you have done so far, and what you hope to do next."
+    ],
+    "c": 1,
+    "t": 20,
+    "topic": "Chapter 13: Sharing Your Business Story & Next Steps",
+    "src": "Chapter 13, page 190",
+    "quote": "1. The Problem or Need You Address: Begin by describing the everyday challenge or need your business helps with. Key elements: A real problem people in your community face; Why this problem matters in daily life; How people currently deal with this challenge; Why current solutions aren’t working well"
+  },
+  {
+    "q": "In Part 4 of your business story (\"How Your Business Works\"), what practical details should you explain?",
+    "a": [
+      "The problem you solve, who benefits from it, and what makes you special.",
+      "How you started, what you have done, and what you hope to do next.",
+      "Your products or services and prices, how you manage costs and quality, and your future plans.",
+      "Your special skills, your own methods, and the trust you built in the community."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 13: Sharing Your Business Story & Next Steps",
+    "src": "Chapter 13, page 191",
+    "quote": "4. How Your Business Works: Explain the practical aspects of how you operate and sustain your business. Key elements: Your products or services and their prices; How you manage your costs; How you ensure good quality; How you’re planning for the future"
+  },
+  {
+    "q": "When adjusting your business story for family and community members, what should you emphasize?",
+    "a": [
+      "Direct benefits to each customer, clear prices, and how to buy from you today.",
+      "How working together helps both sides, and clear expectations for the work.",
+      "Stability, careful money and risk management, and how the business supports family and neighbors.",
+      "Proof that customers value your offer, and a clear plan for using support."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 13: Sharing Your Business Story & Next Steps",
+    "src": "Chapter 13, page 193",
+    "quote": "Talking with Family and Community Members: Focus on stability, responsibility, and how your business contributes to the community. What to emphasize: How your business provides reliable support for your family; Your careful approach to money and risk management; Ways your business helps the wider community; How they might share in or support your progress"
+  },
+  {
+    "q": "How does \"Speaking in Your Community's Style\" make sharing your business story more effective?",
+    "a": [
+      "Starting with a common daily example that shows the problem you solve.",
+      "Speaking from real experience and showing honest care for your work and customers.",
+      "By using common local expressions, respecting cultural attitudes, and matching local expectations.",
+      "Bringing product samples and showing before-and-after results to your listeners."
+    ],
+    "c": 2,
+    "t": 20,
+    "topic": "Chapter 13: Sharing Your Business Story & Next Steps",
+    "src": "Chapter 13, page 197",
+    "quote": "Speaking in Your Community’s Style: Adapt your communication to what works in your local context. Key approaches: Use language and expressions that are common locally; Respect appropriate levels of formality in different settings; Consider cultural attitudes about business and success; Adjust your tone, gestures, and examples to match local expectations"
+  },
+  {
+    "q": "What kind of growth plan makes an entrepreneur three times more likely to achieve sustainable business development?",
+    "a": [
+      "A rigid three-year financial plan with fixed monthly revenue targets for every product.",
+      "An informal day-by-day plan that focuses on daily sales and avoids written goals.",
+      "A cautious plan that keeps products and prices unchanged until you save six months of cash.",
+      "A structured but flexible step-by-step plan that breaks big goals into small, doable actions."
+    ],
+    "c": 3,
+    "t": 20,
+    "topic": "Chapter 13: Sharing Your Business Story & Next Steps",
+    "src": "Chapter 13, pages 199 and 201",
+    "quote": "Creating Your Growth Path: Plan a step-by-step approach to development rather than attempting major changes all at once. Key approaches: Break larger goals into smaller, achievable steps... Research from the Kauffman Foundation shows that Problem-First Entrepreneurs who create structured but flexible growth plans are three times more likely to achieve sustainable business development than those who either avoid planning entirely or create rigid, overambitious plans."
+  }
+]
